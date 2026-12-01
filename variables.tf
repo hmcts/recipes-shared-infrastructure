@@ -100,7 +100,7 @@ variable "rdb_backup_max_snapshot_count" {
 # Postgres
 
 variable "pgsql_sku" {
-  default = "GP_Standard_D2s_v3"
+  default = "GP_Standard_D2ds_v5"
 }
 
 
