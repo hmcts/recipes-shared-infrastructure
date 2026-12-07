@@ -1,6 +1,6 @@
 #!groovy
 //noinspection GroovyUnusedAssignment
-@Library("Infrastructure@2.16.0") _
+@Library("Infrastructure@dtspo-36181-add-more-github-apps") _
 
 def product = "recipes"
 def branchesToSync = ['ithc', 'perftest', 'demo']
